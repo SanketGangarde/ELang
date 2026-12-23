@@ -1,0 +1,28 @@
+# Rust / Cargo build outputs
+/target/
+
+# ELang compiler caches, package downloads & intermediate C outputs
+.elang_cache/
+.elang_pkgs/
+*.elang.c
+coverage/
+
+# Compiled binaries in root/examples/benchmarks (no extension)
+examples/*
+!examples/*.el
+benchmarks/*
+!benchmarks/*.el
+!benchmarks/*.c
+!benchmarks/*.py
+
+# Personal scratch file
+my_app.el
+
+# Packaged VS Code extension binary (attach to GitHub Releases instead)
+editors/vscode-elang/*.vsix
+
+# OS & editor junk
+.DS_Store
+*.swp
+*.swo
+*~

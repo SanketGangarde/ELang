@@ -1,0 +1,49 @@
+{
+  "name": "elang-language",
+  "displayName": "ELang Language Support",
+  "description": "Syntax highlighting, LSP diagnostics/autocomplete/hover/go-to-definition, and block pair colors for ELang (.el).",
+  "version": "0.1.0",
+  "publisher": "elang",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:elang"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "elang",
+        "aliases": [
+          "ELang",
+          "elang"
+        ],
+        "extensions": [
+          ".el"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "elang",
+        "scopeName": "source.elang",
+        "path": "./syntaxes/elang.tmLanguage.json"
+      }
+    ],
+    "configuration": {
+      "title": "ELang",
+      "properties": {
+        "elang.serverPath": {
+          "type": "string",
+          "default": "",
+          "description": "Optional path to the elang compiler executable (used to run `elang lsp`)."
+        }
+      }
+    }
+  }
+}

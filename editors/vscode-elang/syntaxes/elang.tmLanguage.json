@@ -1,0 +1,76 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "ELang",
+  "scopeName": "source.elang",
+  "patterns": [
+    { "include": "#comments" },
+    { "include": "#strings" },
+    { "include": "#numbers" },
+    { "include": "#keywords" },
+    { "include": "#types" },
+    { "include": "#booleans" },
+    { "include": "#functions" },
+    { "include": "#operators" }
+  ],
+  "repository": {
+    "comments": {
+      "name": "comment.line.double-slash.elang",
+      "match": "//.*$"
+    },
+    "strings": {
+      "name": "string.quoted.double.elang",
+      "begin": "\"",
+      "end": "\"",
+      "patterns": [
+        {
+          "name": "constant.character.escape.elang",
+          "match": "\\\\."
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.float.elang",
+          "match": "\\b[0-9][0-9_]*\\.[0-9][0-9_]*\\b"
+        },
+        {
+          "name": "constant.numeric.integer.elang",
+          "match": "\\b[0-9][0-9_]*\\b"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.elang",
+          "match": "\\b(if|else|match|case|repeat|in|break|continue|return|end|arena|unsafe)\\b"
+        },
+        {
+          "name": "keyword.declaration.elang",
+          "match": "\\b(async|fn|struct|enum|trait|test|extern|use|let|set|write|writeln)\\b"
+        },
+        {
+          "name": "keyword.other.elang",
+          "match": "\\b(await|assert|with|spawn|mut|take|read|and|or|not|as|ok|err)\\b"
+        }
+      ]
+    },
+    "types": {
+      "name": "storage.type.elang",
+      "match": "\\b(int|i8|i16|i32|u8|u16|u32|u64|f32|f64|bool|str|list|array|map|ptr|Thread|Future|Chan|Mutex|RwLock|Result|Fn|bytes|void)\\b"
+    },
+    "booleans": {
+      "name": "constant.language.boolean.elang",
+      "match": "\\b(true|false)\\b"
+    },
+    "functions": {
+      "name": "entity.name.function.elang",
+      "match": "\\b([a-zA-Z_][a-zA-Z0-9_]*)\\s*(?=\\()"
+    },
+    "operators": {
+      "name": "keyword.operator.elang",
+      "match": "=>|->|==|!=|<=|>=|<<|>>|\\.\\.|[+\\-*/%<>=&|^~?]"
+    }
+  }
+}
