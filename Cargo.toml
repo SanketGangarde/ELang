@@ -3,5 +3,10 @@ name = "elang"
 version = "0.1.0"
 edition = "2021"
 description = "ELang compiler frontend and C11/GCC native backend"
+license = "MIT"
+repository = "https://github.com/SanketGangarde/ELang"
+readme = "README.md"
+keywords = ["compiler", "programming-language", "c11", "systems"]
+categories = ["compilers", "development-tools"]
 
 [dependencies]
