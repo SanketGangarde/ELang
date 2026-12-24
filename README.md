@@ -208,7 +208,8 @@ cargo test
 
 ## Documentation & Contributing
 
-- See [`SPEC.md`](SPEC.md) for the complete ELang v0.1 specification, standard library reference, and ownership rules.
+- See [`GUIDE.md`](GUIDE.md) for the complete step-by-step ELang programming guide (from variables and loops to generics, concurrency, and C FFI).
+- See [`SPEC.md`](SPEC.md) for the concise v0.1 specification and reference.
 - See [`CONTRIBUTING.md`](CONTRIBUTING.md) if you'd like to build from source, run the test suite, or open a pull request.
 
 ## License
